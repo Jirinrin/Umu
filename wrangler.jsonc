@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "jirinrin-umu",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Only the stitched data file needs the Worker; everything else is served directly.
+    "run_worker_first": ["/Build/webgl_0.1.2.data.unityweb"]
+  }
+}
